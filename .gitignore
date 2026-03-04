@@ -3,6 +3,9 @@ venv/
 env/
 .env
 
+# CSV files
+*.csv
+
 # Jupyter Notebook
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
