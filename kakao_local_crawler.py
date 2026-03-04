@@ -21,11 +21,10 @@ def main():
     print("📍 카카오 로컬 API 장소 크롤러")
     print("=" * 60)
     
-    # 사용자로부터 검색할 키워드들을 입력으로 받습니다.
-    user_input = input("검색할 키워드를 띄어쓰기로 구분하여 입력해 주세요 (예: 바레 요가 필라테스) : ")
+    user_input = input("검색할 키워드를 콤마(,)로 구분하여 입력해 주세요 (예: 바레, 요가, 필라테스) : ")
     
-    # 띄어쓰기 기준으로 쪼개어 리스트로 만듭니다.
-    keywords = [kw.strip() for kw in user_input.split() if kw.strip()]
+    # 콤마(,) 기준으로 쪼개어 리스트로 만듭니다.
+    keywords = [kw.strip() for kw in user_input.split(',') if kw.strip()]
     
     if not keywords:
         print("⚠️ 키워드가 입력되지 않아 프로그램을 종료합니다.")
