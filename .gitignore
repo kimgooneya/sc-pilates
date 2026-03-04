@@ -1,0 +1,23 @@
+# Environments
+venv/
+env/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
+
+# Data files (optional, uncomment if you want to ignore CSVs)
+# *.csv
